@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS A NUMBER </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <h1>NUMBER GUESSING GAME </h1>
+        <p>Try and Guess a random number between 1 and 100 </p>
+        <p>You have 10 attempts to Guess right Number </p>
+        <br>
+        <form class="form">
+            <label2 for="guessField" id="guess">guess a number : </label><br>
+                <input type="text" id="guessField" class="guessField"><br><br>
+                <input type="submit" id="subt" value="Submit guess" class="guessSubmit">
+        </form>
+        <div class="resultParas">
+            <p>Previous guesses : <span class="guesses"></span></p>
+            <p>guesses remaining: <span class="lastResult">10</span></p>
+            <button id="newGame">New Game</button>
+            <p class="lowOrHi">Designed BY Adesh Mishra </p>
+        </div>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>
